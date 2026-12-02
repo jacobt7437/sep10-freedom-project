@@ -88,3 +88,8 @@ As long as healthcare has existed, a need to record patients' medical history ha
   * Checks medical records of patients' families for hereditary conditions
     * The patient may or may not have such conditions so they could be helpful to include in a record
   * Displays conditions below record
+* DNA Scanner
+ * Scans a patient's DNA to instantly create a rudimentary record of their genetic conditions
+  * Could be done through blood, fingernails, hair, etc.
+  * Allows for quick and easy record creation for new patients
+  * Would only be a starting point: a manual record would still have to be created but it could build off one created this way
